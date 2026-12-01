@@ -1,0 +1,108 @@
+{
+  "proyecto": "Predicción de Abandono de Clientes (Churn) — Grupo 6 UNP",
+  "fecha_ejecucion": "2026-11-30 18:39:44",
+  "dataset": {
+    "archivo": "WA_Fn-UseC_-Telco-Customer-Churn.csv",
+    "filas": 7043,
+    "columnas": 21,
+    "tasa_churn_global": 0.26537,
+    "churn_yes": 1869,
+    "churn_no": 5174,
+    "total_charges_en_blanco": 11,
+    "train_filas": 4225,
+    "val_filas": 1409,
+    "test_filas": 1409
+  },
+  "modelo_ganador": {
+    "nombre": "Gradient Boosting",
+    "umbral_optimo_validacion": 0.35,
+    "tamano_archivo_kb": 173.45,
+    "test_umbral_050": {
+      "Modelo": "Gradient Boosting",
+      "CV_ROC_AUC_Media": 0.8494583349964016,
+      "CV_ROC_AUC_DE": 0.01142302544446151,
+      "Train_ROC_AUC": 0.8805427602839879,
+      "Val_ROC_AUC": 0.8382727531065126,
+      "Test_ROC_AUC": 0.846230850706554,
+      "Test_ROC_AUC_IC95_Inf": 0.8237569000076322,
+      "Test_ROC_AUC_IC95_Sup": 0.8676867370984928,
+      "Test_PR_AUC": 0.6640872554068866,
+      "Test_Precision": 0.6805555555555556,
+      "Test_Precision_IC95_Inf": 0.6231343283582089,
+      "Test_Precision_IC95_Sup": 0.7320414624183006,
+      "Test_Recall": 0.5240641711229946,
+      "Test_Recall_IC95_Inf": 0.4733893557422969,
+      "Test_Recall_IC95_Sup": 0.5718610539642348,
+      "Test_F1": 0.5921450151057401,
+      "Test_F1_IC95_Inf": 0.5466443182595608,
+      "Test_F1_IC95_Sup": 0.6343534462332471,
+      "Test_Accuracy": 0.808374733853797,
+      "Test_Brier": 0.1349418001936409,
+      "Tiempo_Entrenamiento_ms": 1429.72,
+      "Latencia_Inferencia_Test_ms": 26.52
+    },
+    "test_umbral_optimo": {
+      "threshold": 0.35,
+      "roc_auc": 0.8462,
+      "roc_auc_ci95": [
+        0.8238,
+        0.8677
+      ],
+      "pr_auc": 0.6641,
+      "precision": 0.5748,
+      "precision_ci95": [
+        0.5275,
+        0.6183
+      ],
+      "recall": 0.7193,
+      "recall_ci95": [
+        0.6738,
+        0.7622
+      ],
+      "f1": 0.639,
+      "f1_ci95": [
+        0.5998,
+        0.6747
+      ],
+      "accuracy": 0.7842,
+      "brier": 0.1349,
+      "confusion_matrix": [
+        [
+          836,
+          199
+        ],
+        [
+          105,
+          269
+        ]
+      ]
+    }
+  },
+  "top_5_variables": [
+    {
+      "Variable": "Contract",
+      "Importancia_ROC_AUC_Media": 0.0737511302281123,
+      "Importancia_ROC_AUC_DE": 0.006264933831249917
+    },
+    {
+      "Variable": "tenure",
+      "Importancia_ROC_AUC_Media": 0.054442442326074016,
+      "Importancia_ROC_AUC_DE": 0.00409331943981653
+    },
+    {
+      "Variable": "InternetService",
+      "Importancia_ROC_AUC_Media": 0.00939826655299798,
+      "Importancia_ROC_AUC_DE": 0.003581528045882353
+    },
+    {
+      "Variable": "MonthlyCharges",
+      "Importancia_ROC_AUC_Media": 0.0064105892686455055,
+      "Importancia_ROC_AUC_DE": 0.0025558431560760847
+    },
+    {
+      "Variable": "OnlineSecurity",
+      "Importancia_ROC_AUC_Media": 0.00610045467462344,
+      "Importancia_ROC_AUC_DE": 0.0015506453056021326
+    }
+  ]
+}

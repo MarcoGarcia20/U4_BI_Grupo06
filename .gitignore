@@ -1,0 +1,23 @@
+# Entorno virtual Python (NO subir a GitHub)
+.venv/
+venv/
+env/
+
+# Cachés de Python y Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Archivos temporales de Office y sistema operativo
+~$*.docx
+~$*.pptx
+~$*.xlsx
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuración local de IDE
+.vscode/
+.idea/
